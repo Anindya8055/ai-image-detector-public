@@ -1,0 +1,65 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+dist/
+frontend/dist/
+
+# Env
+.env
+!.env.example
+
+# Data / runtime
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/thumbnails/*
+!backend/thumbnails/.gitkeep
+backend/weights/*
+!backend/weights/.gitkeep
+backend/logs/*
+!backend/logs/.gitkeep
+backend/database/*.db
+backend/database/*.db-journal
+*.db
+*.sqlite3
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Benchmark images (your own labeled data, not source)
+test_images/real/*
+test_images/ai_generated/*
+!test_images/README.md
+
+# --- added for GitHub push ---
+node_modules/
+.next/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.bin
+*.h5
+*.pkl
+weights/
+models/
+.claude/
+*.log
+.DS_Store

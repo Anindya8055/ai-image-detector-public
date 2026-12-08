@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: #07080d;
+  background-image:
+    radial-gradient(60% 50% at 15% 0%, rgba(139, 92, 246, 0.16) 0%, transparent 60%),
+    radial-gradient(50% 45% at 100% 20%, rgba(34, 211, 238, 0.12) 0%, transparent 60%),
+    radial-gradient(40% 40% at 50% 100%, rgba(251, 91, 143, 0.08) 0%, transparent 60%);
+  background-attachment: fixed;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #23263a;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2f3350;
+}
+
+@layer components {
+  .panel {
+    @apply bg-bg-panel/80 backdrop-blur-sm rounded-2xl border border-border shadow-panel;
+  }
+
+  .panel-elevated {
+    @apply bg-bg-elevated/80 backdrop-blur-sm rounded-2xl border border-border shadow-panel;
+  }
+
+  .label-caps {
+    @apply text-xs font-medium uppercase tracking-[0.14em] text-slate-500;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-2 rounded-full border px-4 py-1.5 font-display font-semibold text-sm;
+  }
+
+  .badge-ai {
+    @apply text-ai border-ai/30 bg-ai/10 shadow-[0_0_20px_-6px_rgba(251,91,143,0.6)];
+  }
+  .badge-human {
+    @apply text-human border-human/30 bg-human/10 shadow-[0_0_20px_-6px_rgba(45,212,191,0.6)];
+  }
+  .badge-warn {
+    @apply text-warn border-warn/30 bg-warn/10 shadow-[0_0_20px_-6px_rgba(251,191,36,0.6)];
+  }
+  .badge-unknown {
+    @apply text-slate-400 border-slate-500/30 bg-slate-500/10;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 rounded-xl text-sm font-medium text-white bg-brand-gradient
+      shadow-glow hover:brightness-110 active:brightness-95 transition disabled:opacity-40 disabled:pointer-events-none;
+  }
+
+  .btn-ghost {
+    @apply px-4 py-2 rounded-xl text-sm font-medium text-slate-300 bg-bg-elevated border border-border
+      hover:border-accent/50 hover:text-white transition disabled:opacity-40 disabled:pointer-events-none;
+  }
+}
